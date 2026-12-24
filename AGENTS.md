@@ -38,7 +38,7 @@ public/                 ← static assets (fonts, images, og)
 | Meta-CV | The project itself |
 | Island | An Astro component with a `client:*` directive |
 | Section | A top-level CV block (experience, education, skills…) |
-| Print view | `/print` route, optimised for PDF export |
+| Print view | `/<lang>/cv-print` route, optimised for PDF export |
 
 ## What Agents Should NOT Do
 

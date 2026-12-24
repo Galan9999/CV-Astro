@@ -1,5 +1,7 @@
 # Meta-CV
 
+**Live:** https://cv-carles-galan.netlify.app
+
 A living CV built with **Astro 4**, **TypeScript**, and **Tailwind CSS**.
 
 ## Philosophy
@@ -10,6 +12,10 @@ A living CV built with **Astro 4**, **TypeScript**, and **Tailwind CSS**.
 - **Performance budget**: LCP ≤ 2.5 s · TBT = 0 · CLS = 0.
 - **WCAG 2.1 AA** accessible out of the box.
 - **Four languages**: `es` (default), `en`, `fr`, `ca` — every string lives in `src/i18n/ui.ts`.
+
+## Currently
+
+- Taking LIDR's Master's in AI Engineering — agents and agentic systems (in progress, 2026).
 
 ## What's on the page
 
