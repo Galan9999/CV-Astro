@@ -11,7 +11,7 @@ export const defaultLang: Lang = 'es';
 export const ui = {
   es: {
     'hero.role':        'SDD · Agentic Engineer · Full Stack',
-    'hero.workflow':    'Hola 👋 — Grok coordina, Claude ejecuta y yo lo dirijo todo desde el móvil, sin tocar el código.',
+    'hero.workflow':    "Hola 👋 Le mando una nota de voz a Grok con una idea; Grok coordina, Claude la programa en la nube y en minutos está en producción. Yo, con el ordenador apagado.",
     'hero.cta':         'Ver proyectos',
     'hero.img.alt':     'Foto de perfil',
     'hero.bio':         'Diseño flujos de desarrollo Spec-Driven donde specs de dominio, agentes y humanos comparten el mismo contrato — antes de escribir código. Full Stack con foco en rendimiento, accesibilidad y arquitecturas agentic.',
@@ -236,7 +236,7 @@ export const ui = {
   },
   en: {
     'hero.role':        'SDD · Agentic Engineer · Full Stack',
-    'hero.workflow':    'Hi 👋 — Grok coordinates, Claude executes, and I steer it all from my phone, without touching the code.',
+    'hero.workflow':    "Hi 👋 I send Grok a voice note with an idea; Grok coordinates, Claude builds it in the cloud, and minutes later it's in production. Me? My computer stays off.",
     'hero.cta':         'View projects',
     'hero.img.alt':     'Profile picture',
     'hero.bio':         'I design Spec-Driven development flows where domain specs, agents, and humans share the same contract — before writing code. Full Stack with a focus on performance, accessibility, and agentic architectures.',
@@ -461,7 +461,7 @@ export const ui = {
   },
   fr: {
     'hero.role':        'SDD · Agentic Engineer · Full Stack',
-    'hero.workflow':    'Bonjour 👋 — Grok coordonne, Claude exécute, et je pilote le tout depuis mon mobile, sans toucher au code.',
+    'hero.workflow':    "Bonjour 👋 J'envoie une note vocale à Grok avec une idée ; Grok coordonne, Claude la code dans le cloud et, en quelques minutes, elle est en production. Moi, ordinateur éteint.",
     'hero.cta':         'Voir les projets',
     'hero.img.alt':     'Photo de profil',
     'hero.bio':         "Je conçois des flux de développement Spec-Driven où specs de domaine, agents et humains partagent le même contrat — avant d'écrire du code. Full Stack orienté performance, accessibilité et architectures agentic.",
@@ -686,7 +686,7 @@ export const ui = {
   },
   ca: {
     'hero.role':        'SDD · Agentic Engineer · Full Stack',
-    'hero.workflow':    'Hola 👋 — Grok coordina, Claude executa i jo ho dirigeixo tot des del mòbil, sense tocar el codi.',
+    'hero.workflow':    "Hola 👋 Envio una nota de veu a Grok amb una idea; Grok coordina, Claude la programa al núvol i en minuts és a producció. Jo, amb l'ordinador apagat.",
     'hero.cta':         'Veure projectes',
     'hero.img.alt':     'Foto de perfil',
     'hero.bio':         'Disseny fluxos de desenvolupament Spec-Driven on specs de domini, agents i humans comparteixen el mateix contracte — abans d\'escriure codi. Full Stack amb focus en rendiment, accessibilitat i arquitectures agentic.',
